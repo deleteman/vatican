@@ -2,7 +2,7 @@
 
 [![NPM](https://nodei.co/npm/vatican.png?downloads=true&stars=true)](https://nodei.co/npm/vatican/)
 
-Vatican attemps to be a micro-framework for creating APIs as quickly as possible.
+Vatican attempts to be a micro-framework for creating APIs as quickly as possible.
 One of the key features of Vatican is the use of annotations on methods to define the endpoints of the API.
 
 For a full code example of an app using Vatican, check out this repo: https://github.com/deleteman/vatican-example
@@ -71,8 +71,8 @@ $ npm test
 
 ## v 1.2.1
 
-+ Fixed bug causing vatican to match incorrecly urls with similar templates
-+ Changed preprocessing chain, so that now handler methods recieve the _next_ function and can trigger the generic error handler functions
++ Fixed bug causing vatican to match incorrectly urls with similar templates
++ Changed preprocessing chain, so that now handler methods receive the _next_ function and can trigger the generic error handler functions
 
 ## v 1.2.0
 
